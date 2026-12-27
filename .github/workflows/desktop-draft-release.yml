@@ -5,7 +5,7 @@ name: Desktop draft
 # It makes a *draft* release and stops there: the files sit in the repository's
 # drafts, where only the people with access can see them, until somebody
 # publishes them by hand. The phone's release workflow is a different workflow
-# and a different lineage — this one builds the desktop alone.
+# and a different lineage - this one builds the desktop alone.
 on:
   workflow_dispatch:
     inputs:
@@ -16,7 +16,7 @@ on:
       title:
         description: "Title of the draft release"
         required: false
-        default: "Auris Desktop — private demo"
+        default: "Auris Desktop - private demo"
 
 permissions:
   contents: write
@@ -174,7 +174,7 @@ jobs:
           jar tf "$jar" | grep -q 'native/auris_window.dll'
           # The runtime image jlink cut from the JDK. Without the charset tables it falls back
           # to the system code page and every UTF-8 string comes back mangled. The image has no
-          # java executable — the app launcher loads it directly — so the module list is read
+          # java executable - the app launcher loads it directly - so the module list is read
           # from the release file jlink writes.
           runtime=""
           for candidate in \

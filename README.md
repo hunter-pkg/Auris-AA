@@ -48,7 +48,7 @@ Grab the newest APK from **[Latest Release](https://github.com/hunter-pkg/Auris-
 </div>
 
 > [!IMPORTANT]
-> Auris is a community fork of [BitChord](https://github.com/kushagrasinghx/BitChord) by [kushagra](https://github.com/kushagrasinghx) — the original app is his work, and credit belongs to him. This fork adds the interface and features described below and is maintained by [OreoMuncher45](https://github.com/OreoMuncher45).
+> Auris is a community fork of [BitChord](https://github.com/kushagrasinghx/BitChord) by [kushagra](https://github.com/kushagrasinghx) - the original app is his work, and credit belongs to him. This fork adds the interface and features described below and is maintained by [OreoMuncher45](https://github.com/OreoMuncher45).
 
 > [!NOTE]
 > Auris is not affiliated with, endorsed by, or connected to YouTube, Google, Deezer, Tidal, or any other service mentioned here.
@@ -64,22 +64,22 @@ Android only. No ads, no telemetry, no account required, no "Pro" tier.
 ## Features
 
 ### Interface
-- **Apple Music–style layout** — full-bleed Now Playing, large artwork, and a seeded palette that follows the current cover.
-- **Folding glass navigation** — one bar that folds as you scroll, with a search pill that now docks directly on top of the keyboard.
-- **Customisation hub** — pin colours for buttons, seekbar, text and lyrics, or leave them on Automatic. Automatic ink uses the artwork's own average colour, nudged brighter or darker so it stays legible.
+- **Apple Music-style layout** - full-bleed Now Playing, large artwork, and a seeded palette that follows the current cover.
+- **Folding glass navigation** - one bar that folds as you scroll, with a search pill that now docks directly on top of the keyboard.
+- **Customisation hub** - pin colours for buttons, seekbar, text and lyrics, or leave them on Automatic. Automatic ink uses the artwork's own average colour, nudged brighter or darker so it stays legible.
 - **Light and dark themes**, reduced motion, and Home/Library layout toggles.
 
 ### Listening
-- **Flow** — an endless personal mix that unlocks at 16 favourites, trains on skips and bans, refreshes hourly, survives restarts, and never autoplays until you press play.
-- **Classipod** — a full iPod Classic theme with click-wheel navigation and Cover Flow.
-- **Automix V2** — DJ-style transitions with beat locking, entrance rescoring and vocal gating.
-- **Sing** — karaoke mode that turns the lead vocal down so you can sing over the track.
-- **Honest lossless numbers** — stats and Discord presence report the decoded PCM rate (1411 / 4608 kbps), never a container guess.
-- **AI badge with strict mode** — flags AI-generated uploads and can skip them.
+- **Flow** - an endless personal mix that unlocks at 16 favourites, trains on skips and bans, refreshes hourly, survives restarts, and never autoplays until you press play.
+- **Classipod** - a full iPod Classic theme with click-wheel navigation and Cover Flow.
+- **Automix V2** - DJ-style transitions with beat locking, entrance rescoring and vocal gating.
+- **Sing** - karaoke mode that turns the lead vocal down so you can sing over the track.
+- **Honest lossless numbers** - stats and Discord presence report the decoded PCM rate (1411 / 4608 kbps), never a container guess.
+- **AI badge with strict mode** - flags AI-generated uploads and can skip them.
 
 ### Library & downloads
 - **Downloads play at your chosen quality when online**, with the downloaded file kept as the offline fallback.
-- **Instant downloads screen** — snapshot first paint, batched verification, single-song cache updates.
+- **Instant downloads screen** - snapshot first paint, batched verification, single-song cache updates.
 - **Save cover art** from any song menu.
 - **Replay** appears in Library through a Customisation toggle instead of taking over Home.
 
@@ -92,9 +92,9 @@ For Example:
 | Addon | What it does |
 |---|---|
 | **Auris Addon** | Hi-Fi FLAC through community instances, with automatic failover and a refreshed instance list. |
-| **Auris Hi-Res Lossless Addon** | Direct FLAC files at measured quality — no converter, no account, no waiting. |
+| **Auris Hi-Res Lossless Addon** | Direct FLAC files at measured quality - no converter, no account, no waiting. |
 
-Those two names belong to the sources Auris ships, and only those are permanent. **Anything you add yourself stays yours**: it is listed under its own name or host, and it can always be deleted — including links that happen to speak one of the built-in protocols. Adding an addon never creates a second "Auris" row.
+Those two names belong to the sources Auris ships, and only those are permanent. **Anything you add yourself stays yours**: it is listed under its own name or host, and it can always be deleted - including links that happen to speak one of the built-in protocols. Adding an addon never creates a second "Auris" row.
 
 > **Why the addons aren't named after their backends:** they run on volunteers' servers and free tiers. Naming them draws traffic, and traffic gets things rate-limited or shut down. The endpoints, fallbacks and setup steps are all in the source for anyone who wants to look.
 
@@ -133,9 +133,9 @@ Auris is free and open source, and it is staying that way. A star, a bug report 
 
 | Asset | Address |
 |---|---|
-| **Nano (XNO)** — instant, feeless, no minimum | `nano_1zqdw3qf1z8k3jx8jintaiwpo3yz7zqh1me4ph5j439ts8hsppx8dzy4xcsz` |
+| **Nano (XNO)** - instant, feeless, no minimum | `nano_1zqdw3qf1z8k3jx8jintaiwpo3yz7zqh1me4ph5j439ts8hsppx8dzy4xcsz` |
 | **USDC on Base** (EVM) | `0x3f262ee685ced4a8270cece45ebdfdb2b18f54b5` |
-| **Zcash (ZEC)** — shielded unified address | `u1z9k30yyvy63f5w0jypt02kvvw6dcpcgprlhzmsgc57mw6qc8rtuc5tfd9ny4atqhr448udexhkuc8xgl0z5rd9njuxnwl7kh2ahqwcqlydt9dpr4t40eawr5st74as5jed669993epsnwuejnrwv4yrkx065pqvmt0cr8gdwggcv2djp` |
+| **Zcash (ZEC)** - shielded unified address | `u1z9k30yyvy63f5w0jypt02kvvw6dcpcgprlhzmsgc57mw6qc8rtuc5tfd9ny4atqhr448udexhkuc8xgl0z5rd9njuxnwl7kh2ahqwcqlydt9dpr4t40eawr5st74as5jed669993epsnwuejnrwv4yrkx065pqvmt0cr8gdwggcv2djp` |
 
 <details>
 <summary><b>Copy-paste block</b></summary>
@@ -155,7 +155,7 @@ u1z9k30yyvy63f5w0jypt02kvvw6dcpcgprlhzmsgc57mw6qc8rtuc5tfd9ny4atqhr448udexhkuc8x
 
 ## Credits & license
 
-- **BitChord** by [kushagra](https://github.com/kushagrasinghx) — the app this fork is built on. If you redistribute Auris, keep that credit.
+- **BitChord** by [kushagra](https://github.com/kushagrasinghx) - the app this fork is built on. If you redistribute Auris, keep that credit.
 - Everyone whose libraries and community services make the addons possible.
 - Third-party components and their licences are listed in [NOTICE](NOTICE).
 

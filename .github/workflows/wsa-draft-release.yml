@@ -16,7 +16,7 @@ on:
       title:
         description: "Title of the draft release"
         required: false
-        default: "Auris on Windows — private demo"
+        default: "Auris on Windows - private demo"
 
 permissions:
   contents: write
