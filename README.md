@@ -36,9 +36,9 @@ Grab the newest APK from **[Latest Release](https://github.com/hunter-pkg/Auris-
 
 <br/>
 
-[![Latest release](https://img.shields.io/github/v/release/OreoMuncher45/BitChordNext?style=for-the-badge&labelColor=0d1117)](https://github.com/OreoMuncher45/BitChordNext/releases)
-[![License](https://img.shields.io/github/license/OreoMuncher45/BitChordNext?style=for-the-badge&labelColor=0d1117)](https://github.com/OreoMuncher45/BitChordNext/blob/main/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/OreoMuncher45/BitChordNext/total?style=for-the-badge&labelColor=0d1117)](https://github.com/OreoMuncher45/BitChordNext/releases)
+[![Latest release](https://badgen.net/github/release/hunter-pkg/Auris-AA?label=Release&color=0EA5E9)](https://github.com/hunter-pkg/Auris-AA/releases)
+[![License](https://badgen.net/badge/License/GPL%203.0/2EA043)](https://github.com/hunter-pkg/Auris-AA/blob/main/LICENSE)
+[![Downloads](https://badgen.net/github/assets-dl/hunter-pkg/Auris-AA?label=Downloads&color=0969DA)](https://github.com/hunter-pkg/Auris-AA/releases)
 
 <br/>
 <img src="BANNER.png" alt="Auris app icon" width="500" />
@@ -100,7 +100,7 @@ Those two names belong to the sources Auris ships, and only those are permanent.
 
 ## Download
 
-Grab the latest signed APK from the [Releases](https://github.com/OreoMuncher45/BitChordNext/releases) page. Current build: **2.2.17** (`versionCode 79`, package `com.dev.bitchord`).
+Grab the latest signed APK from the [Releases](https://github.com/hunter-pkg/Auris-AA/releases) page. Current build: **2.2.17** (`versionCode 79`, package `com.dev.bitchord`).
 
 | APK | Use it for |
 |---|---|
@@ -129,7 +129,7 @@ A signed, installable release APK is produced by the **Flow Debug APK** workflow
 
 Auris is free and open source, and it is staying that way. A star, a bug report or a pull request is appreciated as much as a donation.
 
-- [Discord](https://discord.gg/8VnWqcuzqg) · [Reddit](https://reddit.com/r/BitChordNext) · [Issues](https://github.com/OreoMuncher45/BitChordNext/issues) · [Patreon](https://www.patreon.com/cw/crimsanity)
+- [Discord](https://discord.gg/8VnWqcuzqg) · [Reddit](https://reddit.com/r/BitChordNext) · [Issues](https://github.com/hunter-pkg/Auris-AA/issues) · [Patreon](https://www.patreon.com/cw/crimsanity)
 
 | Asset | Address |
 |---|---|
